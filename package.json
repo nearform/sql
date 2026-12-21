@@ -32,7 +32,7 @@
     "pg": "^8.20.0",
     "sql-template-strings": "^2.2.2",
     "standard": "^17.1.2",
-    "tstyche": "^7.1.0"
+    "tstyche": "^8.0.0"
   },
   "standard": {
     "ignore": [
